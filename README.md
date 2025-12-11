@@ -92,7 +92,7 @@ Pour plus de détails, consultez le [README.md](./task-manager/README.md) dans l
 
 ## 👤 Auteur
 
-[Votre Nom et Prénom]
+Ghait
 
 ## 📄 Licence
 
